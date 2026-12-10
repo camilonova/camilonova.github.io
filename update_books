@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json
 import os
+import urllib.error
 import urllib.request
 from urllib.parse import quote
 from pathlib import Path
@@ -35,10 +36,21 @@ def fetch_page(offset, token):
     request = urllib.request.Request(
         'https://api.hardcover.app/v1/graphql',
         data=json.dumps({'query': QUERY, 'variables': variables}).encode(),
-        headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'},
+        headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/json',
+                 'User-Agent': 'camilonova-books/1.0 (+https://camilonova.com)'},
     )
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-        result = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+            result = json.load(response)
+    except urllib.error.HTTPError as error:
+        with error:
+            if error.headers.get('cf-mitigated') == 'challenge':
+                raise ValueError(f'HTTP {error.code}: Cloudflare challenged the API request') from error
+            try:
+                detail = json.load(error)
+            except ValueError:
+                raise ValueError(f'Hardcover returned HTTP {error.code} ({error.reason})') from error
+            raise ValueError(f'Hardcover returned HTTP {error.code}: {str(detail).replace(token, "[redacted]")[:600]}') from error
     if result.get('errors'):
         raise ValueError(f"Hardcover query failed: {result['errors'][0]['message']}")
     users = result['data']['users']
