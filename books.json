@@ -1,1666 +1,1690 @@
 [
   {
-    "book_id": "40718726",
+    "book_id": "337236",
+    "title": "The Alchemist",
+    "book_large_image_url": "https://assets.hardcover.app/editions/30399646/6724991536065856.jpg",
+    "author_name": "Paulo Coelho",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-alchemist"
+  },
+  {
+    "book_id": "3184935",
+    "title": "Healthy How: The Missing Link Between Vision and Execution in the Age of Imagination",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878060/b77804b8a9913746ba11e16d81ce8e7ea854ce35.jpeg",
+    "author_name": "Shane McKenzie",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/healthy-how"
+  },
+  {
+    "book_id": "3184937",
+    "title": "The Poet's Rebellion",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878062/b2d9583b3beea2f8fff002795a4ef1955e412426.jpeg",
+    "author_name": "Kate Harris",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-poets-rebellion"
+  },
+  {
+    "book_id": "1558727",
+    "title": "The Wonder Switch: The Difference Between Limiting Your Life and Living Your Dream",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31621976/75b24d1f22ef0d8b3d81e2fc5c5982ee32648f4b.jpeg",
+    "author_name": "Harris III, Kevin Carroll",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-wonder-switch-the-difference-between-limiting-your-life-and-living-your-dream"
+  },
+  {
+    "book_id": "56758",
     "title": "Genghis Khan and the Making of the Modern World",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1530716694l/40718726._SY475_.jpg",
-    "author_name": "Jack Weatherford",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/40718726/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60253475/4febc2edb37f92d40e484ed37f2ea89b7e41c6b7.jpeg",
+    "author_name": "Jack Weatherford, Jonathan Davis",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/genghis-khan-and-the-making-of-the-modern-world"
   },
   {
-    "book_id": "54564245",
-    "title": "The Importance of Being Earnest",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1594980079l/54564245._SY475_.jpg",
-    "author_name": "Oscar Wilde",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/54564245/67012247"
+    "book_id": "468976",
+    "title": "The Importance of Being Earnest and Other Plays",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30386811/8b63d7e5621979d2c4e47609f674a30a80e53e35.jpeg",
+    "author_name": "Oscar Wilde, Richard Allen Cave",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-importance-of-being-earnest-and-other-plays"
   },
   {
-    "book_id": "43261020",
-    "title": "Animal Farm: The Graphic Novel",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555732548l/43261020._SX318_.jpg",
-    "author_name": "Odyr",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/43261020/67012247"
+    "book_id": "356467",
+    "title": "Animal Farm",
+    "book_large_image_url": "https://assets.hardcover.app/edition/22658835/7019472-L.jpg",
+    "author_name": "George Orwell",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/animal-farm"
   },
   {
-    "book_id": "218266471",
+    "book_id": "142593",
     "title": "Mere Christianity",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1743101904l/218266471._SY475_.jpg",
-    "author_name": "C.S. Lewis",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/218266471/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/43340530/befa3e30068dc360cca1b23097c1560a4ac8e630.jpeg",
+    "author_name": "C. S. Lewis, Kathleen Norris",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/mere-christianity"
   },
   {
-    "book_id": "77347",
+    "book_id": "295243",
     "title": "1776",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1536595077l/77347._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32182218/fbf8c489-7f62-4956-83a9-85daabb48796.jpg",
     "author_name": "David McCullough",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/77347/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/1776"
   },
   {
-    "book_id": "245924086",
+    "book_id": "58308",
     "title": "The Problems of Philosophy",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1767098960l/245924086._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/3512855/f5dd004c2fba6e55de4bd9f548d6be7bf520db5d.jpeg",
     "author_name": "Bertrand Russell",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/245924086/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-problems-of-philosophy"
   },
   {
-    "book_id": "34564809",
-    "title": "Ender's Game (The Ender Saga, 1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1493786131l/34564809.jpg",
+    "book_id": "158268",
+    "title": "Ender's Game",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61075411/dd7e2678859a7230551382016b03219be682e693.jpeg",
     "author_name": "Orson Scott Card",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34564809/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/enders-game"
   },
   {
-    "book_id": "968634",
-    "title": "Cannery Row (Cannery Row, #1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348676583l/968634.jpg",
+    "book_id": "89660",
+    "title": "Cannery Row",
+    "book_large_image_url": "https://assets.hardcover.app/editions/14300528/7466425765168383-canneryrow.jpg",
     "author_name": "John Steinbeck",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/968634/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/cannery-row"
   },
   {
-    "book_id": "123849465",
-    "title": "Uglies (Uglies, #1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1679880002l/123849465._SY475_.jpg",
+    "book_id": "203914",
+    "title": "Uglies",
+    "book_large_image_url": "https://assets.hardcover.app/editions/30714503/3417959155055859.jpg",
     "author_name": "Scott Westerfeld",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/123849465/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/uglies"
   },
   {
-    "book_id": "60569791",
+    "book_id": "1181334",
     "title": "On Writing (and Writers): A Miscellany of Advice and Opinions",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1657520286l/60569791.jpg",
-    "author_name": "C.S. Lewis",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/60569791/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60342772/2fa1f26d40d5e2ef559649cc0bcfb7efb8753bba.jpeg",
+    "author_name": "C. S. Lewis",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/on-writing-and-writers"
   },
   {
-    "book_id": "53356280",
-    "title": "The Wisdom of Insecurity",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1589055765l/53356280._SY475_.jpg",
-    "author_name": "Alan W. Watts",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/53356280/67012247"
+    "book_id": "103971",
+    "title": "The Wisdom of Insecurity: A Message for an Age of Anxiety",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30630319/f63f6b5991a04d087bc94d905dc3da48567d3843.jpeg",
+    "author_name": "Alan Watts",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-wisdom-of-insecurity"
   },
   {
-    "book_id": "551750",
+    "book_id": "786703",
     "title": "Who Am I?: The Teachings of Bhagavan Sri Ramana Maharshi",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1542895533l/551750._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59926419/adc60c576881d721f9e64fef6d26e7b1b47819a8.jpeg",
     "author_name": "Ramana Maharshi",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/551750/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/who-am-i-the-teachings-of-bhagavan-sri-ramana-maharshi"
   },
   {
-    "book_id": "34113939",
-    "title": "Scale: The Universal Laws of Growth, Innovation, Sustainability, and the Pace of Life, in Organisms, Cities, Economies, and Companies",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1486222236l/34113939._SY475_.jpg",
+    "book_id": "537604",
+    "title": "Scale",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30493553/content.jpeg",
     "author_name": "Geoffrey West",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34113939/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/scale-2017"
   },
   {
-    "book_id": "220258740",
+    "book_id": "633330",
     "title": "Poor Richard's Almanac",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728486559l/220258740._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30610293/content.jpeg",
     "author_name": "Benjamin Franklin",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/220258740/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/poor-richards-almanac"
   },
   {
-    "book_id": "35259727",
-    "title": "Winnie-The-Pooh (Winnie-the-Pooh, #1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1498847028l/35259727.jpg",
+    "book_id": "858727",
+    "title": "Winnie-The-Pooh",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30874844/3c71c361-2863-454e-8614-3d9f3dbd88a6.jpg",
     "author_name": "A.A. Milne",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/35259727/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/winnie-the-pooh-classic-gift-edition-1926"
   },
   {
-    "book_id": "245824943",
+    "book_id": "3184936",
     "title": "Lala Sings Them Home: A Story of Love, Music, and Finding Your Way Back Home",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1766820081l/245824943._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878061/c0b952ba4045c698b5a460a6f0b25b37507e30e8.jpeg",
     "author_name": "Camilo Nova",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/245824943/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/lala-sings-them-home"
   },
   {
-    "book_id": "35297258",
+    "book_id": "1170524",
     "title": "The American Spirit: Who We Are and What We Stand For",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1519618687l/35297258._SY475_.jpg",
+    "book_large_image_url": "",
     "author_name": "David McCullough",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/35297258/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-american-spirit-who-we-are-and-what-we-stand-for-who-we-are-and-what-we-stand-for"
   },
   {
-    "book_id": "59883574",
+    "book_id": "573971",
     "title": "Platonic: How the Science of Attachment Can Help You Make\u2014and Keep\u2014Friends",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1648411413l/59883574.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30537319/c3de15f8-0b4a-428d-a3cc-8cf59add7fc4.jpg",
     "author_name": "Marisa G. Franco",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/59883574/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/platonic"
   },
   {
-    "book_id": "36326439",
+    "book_id": "374352",
     "title": "The State of Affairs: Rethinking Infidelity",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506725349l/36326439._SY475_.jpg",
-    "author_name": "Esther Perel",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/36326439/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/2686202/1a1d405c8d31d77ca6b31c64d5506cc04a9ddf0a.jpeg",
+    "author_name": "Esther Perel, Esther Perel",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-state-of-affairs-rethinking-infidelity"
   },
   {
-    "book_id": "59991434",
+    "book_id": "1701061",
     "title": "The Motern Method",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1641017344l/59991434._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31796056/00c125cb2493f137f51377d78f3d8ded518a1c6d.jpeg",
     "author_name": "Matt Farley",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/59991434/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-motern-method"
   },
   {
-    "book_id": "55608342",
-    "title": "The Unbearable Lightness of Being:",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1602261866l/55608342._SX318_.jpg",
-    "author_name": "Milan Kundera",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/55608342/67012247"
+    "book_id": "433209",
+    "title": "The Unbearable Lightness of Being",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4217750/72d1bf3ad18a7fe5d125775415414551e24c0ab3.jpeg",
+    "author_name": "Milan Kundera, Michael Henry Heim",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-unbearable-lightness-of-being"
   },
   {
-    "book_id": "10754019",
+    "book_id": "427791",
     "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328319698l/10754019.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/8221487/e3685893f8a17ade9443649e60429c1358e18871.jpeg",
     "author_name": "Joshua Foer",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/10754019/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/moonwalking-with-einstein"
   },
   {
-    "book_id": "125116554",
-    "title": "Same as Ever: A Guide to What Never Changes",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1680687321l/125116554._SY475_.jpg",
+    "book_id": "1007416",
+    "title": "Same as Ever: Timeless Lessons on Risk, Opportunity and Living a Good Life",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4542789/1c71396b4325989a8a6bb22ea3f4a295c0290b28.jpeg",
     "author_name": "Morgan Housel",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/125116554/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/same-as-ever"
   },
   {
-    "book_id": "39944682",
-    "title": "Culture Code",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1550070369l/39944682._SY475_.jpg",
+    "book_id": "38424",
+    "title": "The Culture Code: The Secrets of Highly Successful Groups",
+    "book_large_image_url": "https://assets.hardcover.app/edition/20652562/82af21a40ff2fd542e5f13a256530d9a5534ee3f.jpeg",
     "author_name": "Daniel Coyle",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/39944682/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-culture-code-the-secrets-of-highly-successful-groups"
   },
   {
-    "book_id": "53588649",
+    "book_id": "1805512",
     "title": "Inner Excellence: Train Your Mind for Extraordinary Performance and the Best Possible Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1590701344l/53588649._SY475_.jpg",
-    "author_name": "Jim     Murphy",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/53588649/67012247"
+    "book_large_image_url": "",
+    "author_name": "Jim Murphy",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/inner-excellence-train-your-mind-for-extraordinary-performance-and-the-best-possible-life"
   },
   {
-    "book_id": "39383537",
+    "book_id": "1495075",
     "title": "Hidden Christmas: The Surprising Truth Behind the Birth of Christ",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1541382462l/39383537._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/1032722/b0c792ba7fa1e9759c3f36ea0b6b33a85ad98c52.jpeg",
     "author_name": "Timothy J. Keller",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/39383537/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/hidden-christmas-the-surprising-truth-behind-the-birth-of-christ-1716"
   },
   {
-    "book_id": "13573086",
+    "book_id": "777120",
     "title": "Ficciones",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344371463l/13573086.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/27607251/07db65332612e3640198ac30d6e6c6e600aa0a5f.jpeg",
     "author_name": "Jorge Luis Borges",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/13573086/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/ficciones-hayaller-ve-hikayeler-1944"
   },
   {
-    "book_id": "125165",
+    "book_id": "438047",
     "title": "Pedro P\u00e1ramo",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1744042863l/125165._SY475_.jpg",
-    "author_name": "Juan Rulfo",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/125165/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/7572311/364226ff5129d10291b2c1a2bdedd61ba1d4ca7c.jpeg",
+    "author_name": "Juan Rulfo, Douglas J. Weatherford, Gabriel Garc\u00eda M\u00e1rquez",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/pedro-paramo"
   },
   {
-    "book_id": "43790185",
+    "book_id": "437099",
     "title": "The Algebra of Happiness: Notes on the Pursuit of Success, Love, and Meaning",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1548861158l/43790185._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/47701171/f6efb826c25dafa9d8154e5383be154d151344b3.jpeg",
     "author_name": "Scott Galloway",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/43790185/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-algebra-of-happiness"
   },
   {
-    "book_id": "52283963",
+    "book_id": "478155",
     "title": "The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1566473431l/52283963._SX318_SY475_.jpg",
-    "author_name": "Rob  Fitzpatrick",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/52283963/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/45326482/e459727d9bd2aec84850b8dfc849c57a53c899e1.jpeg",
+    "author_name": " Rob Fitzpatrick",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-mom-test"
   },
   {
-    "book_id": "220817728",
-    "title": "Atmosphere",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1730469032l/220817728._SY475_.jpg",
+    "book_id": "1561653",
+    "title": "Atmosphere: A Love Story",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31625541/d80d0f61-d2a6-488f-a93c-a5dfc5a32faa.jpg",
     "author_name": "Taylor Jenkins Reid",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/220817728/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/atmosphere-a-love-story"
   },
   {
-    "book_id": "231148075",
+    "book_id": "2094619",
     "title": "The Art of Spending Money: Simple Choices for a Richer Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1747192735l/231148075._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32287876/6a62f533d02796d42328709932574087c6e6ddc2.jpeg",
     "author_name": "Morgan Housel",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/231148075/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-art-of-spending-money"
   },
   {
-    "book_id": "18708681",
-    "title": "Sam Walton: Made In America",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1404961792l/18708681.jpg",
+    "book_id": "478165",
+    "title": "Sam Walton, made in America",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/592299/c35de4646606dea0c028e1268ca87a2fcd0e49db.jpeg",
     "author_name": "Sam Walton",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/18708681/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/sam-walton-made-in-america"
   },
   {
-    "book_id": "56199402",
+    "book_id": "883372",
     "title": "Read People Like a Book: How to Analyze, Understand, and Predict People\u2019s Emotions, Thoughts, Intentions, and Behaviors",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1607355306l/56199402._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30902541/441f0eed-62f3-4085-a4c0-dc496f67ebe1.jpg",
     "author_name": "Patrick King",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/56199402/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/read-people-like-a-book"
   },
   {
-    "book_id": "8128736",
-    "title": "Catching the Big Fish: Meditation, Consciousness, and Creativity: 10th Anniversary Edition",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1703496492l/8128736._SX318_.jpg",
-    "author_name": "David  Lynch",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/8128736/67012247"
+    "book_id": "101575",
+    "title": "Catching the Big Fish: Meditation, Consciousness, and Creativity",
+    "book_large_image_url": "https://assets.hardcover.app/edition/6030244/b379a3230f8fb988a7a6d699fb09ce1524e3c4a1.jpeg",
+    "author_name": "David Lynch",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/catching-the-big-fish"
   },
   {
-    "book_id": "33313",
+    "book_id": "265529",
     "title": "Kitchen Confidential: Adventures in the Culinary Underbelly",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1433739086l/33313._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/50283901/f5ee69cbc973553cc887db97b79c63b2901b0014.jpeg",
     "author_name": "Anthony Bourdain",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/33313/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/kitchen-confidential"
   },
   {
-    "book_id": "45892184",
+    "book_id": "187993",
     "title": "The Silent Patient",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1579068889l/45892184.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30408097/283e4f71-ecbc-4e2c-8876-6fdfad786456.jpg",
     "author_name": "Alex Michaelides",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/45892184/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-silent-patient"
   },
   {
-    "book_id": "60965426",
+    "book_id": "554278",
     "title": "The Creative Act: A Way of Being",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1663707011l/60965426.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/30513220/57736a93-b5e0-4f61-9487-4e2586617bee.jpg",
     "author_name": "Rick Rubin",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/60965426/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-creative-act"
   },
   {
-    "book_id": "25018903",
-    "title": "Managing Oneself (Harvard Business Review Classics)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1429637717l/25018903.jpg",
+    "book_id": "434451",
+    "title": "Managing Oneself",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/31974836/cb36b6b7cfef374e9d891afd725db39acc5b4aaa.jpeg",
     "author_name": "Peter F. Drucker",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/25018903/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/managing-oneself"
   },
   {
-    "book_id": "51590368",
+    "book_id": "2525599",
     "title": "A Mind for Sales: Daily Habits and Practical Strategies for Sales Success",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1582442256l/51590368._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/2801733/09cf097aea5aa793ebec650e609a67277d24cba4.jpeg",
     "author_name": "Mark   Hunter",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/51590368/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/a-mind-for-sales-daily-habits-and-practical-strategies-for-sales-success"
   },
   {
-    "book_id": "57252011",
-    "title": "The EOS Life: How to Live Your Ideal Entrepreneurial Life (The Traction Library)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1614687304l/57252011.jpg",
-    "author_name": "Gino Wickman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/57252011/67012247"
+    "book_id": "2630526",
+    "title": "The EOS Life: How to Live Your Ideal Entrepreneurial Life",
+    "book_large_image_url": "",
+    "author_name": "Gino Wickman, Don Tinney",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-eos-life-how-to-live-your-ideal-entrepreneurial-life"
   },
   {
-    "book_id": "60316970",
+    "book_id": "880213",
     "title": "A First Time for Everything",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654481332l/60316970.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60028107/d55474b6bc2f28c6fc9a0fdaf1aa95c196622f40.jpeg",
     "author_name": "Dan Santat",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/60316970/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/a-first-time-for-everything-2023"
   },
   {
-    "book_id": "60880804",
+    "book_id": "900884",
     "title": "Buy Back Your Time: Get Unstuck, Reclaim Your Freedom, and Build Your Empire",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1673460596l/60880804._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61579923/e10ca63ec93b158ab224d38ea6a8854dc0c784b0.jpeg",
     "author_name": "Dan Martell",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/60880804/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/buy-back-your-time-get-unstuck-reclaim-your-freedom-and-build-your-empire"
   },
   {
-    "book_id": "217458368",
+    "book_id": "3153590",
     "title": "Siddhartha",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1723619835l/217458368._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4780086/e70cecfd3a51c598dd38ca57fe02b2a7dce48073.jpeg",
     "author_name": "Hermann Hesse",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/217458368/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/siddhartha-d0ac338a-c9f0-43b8-b30b-55fa908ac0d6"
   },
   {
-    "book_id": "21455476",
+    "book_id": "1722698",
     "title": "The Star Principle: How it can make you rich",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394721019l/21455476.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32265416/33eea94073f41c9e15cba46cb6c54505a1ddf56b.jpeg",
     "author_name": "Richard Koch",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/21455476/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-star-principle-how-it-can-make-you-rich"
   },
   {
-    "book_id": "38821039",
-    "title": "The Making of a Manager: What to Do When Everyone Looks to You",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1548809382l/38821039.jpg",
-    "author_name": "Julie Zhuo",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/38821039/67012247"
+    "book_id": "3035971",
+    "title": "The Making of a Permabear: The Perils of Long-term Investing in a Short-term World",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4380715/1b9a30bb34e5dc4f5fcc67ac8b0b1b7852380881.jpeg",
+    "author_name": "Jeremy Grantham, Edward Chancellor",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-making-of-a-permabear"
   },
   {
-    "book_id": "16158498",
+    "book_id": "6139",
     "title": "Give and Take: A Revolutionary Approach to Success",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1356136579l/16158498.jpg",
-    "author_name": "Adam  Grant",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/16158498/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/30401305/72473b33cd2e4a4809b3841eb30ca19569ea16a6.jpeg",
+    "author_name": "Adam M. Grant",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/give-and-take"
   },
   {
-    "book_id": "60385820",
+    "book_id": "1352992",
     "title": "The 80/20 Principle: Achieve More with Less",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1644494048l/60385820._SY475_.jpg",
+    "book_large_image_url": "",
     "author_name": "Richard Koch",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/60385820/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-80-20-principle-achieve-more-with-less"
   },
   {
-    "book_id": "196239284",
-    "title": "$100M Leads: How to Get Strangers To Want To Buy Your Stuff (Acquisition.com $100M Series)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1691740604l/196239284._SY475_.jpg",
+    "book_id": "926555",
+    "title": "$100M Leads: How to Get Strangers To Want To Buy Your Stuff",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61623949/d65b91796208fc5b2224f42fdc507923c37faf1a.jpeg",
     "author_name": "Alex Hormozi",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/196239284/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/100m-leads"
   },
   {
-    "book_id": "12767994",
+    "book_id": "913594",
     "title": "The Fabric of Reality: The Science of Parallel Universes--and Its Implications",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328318620l/12767994.jpg",
+    "book_large_image_url": "",
     "author_name": "David Deutsch",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/12767994/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-fabric-of-reality-the-science-of-parallel-universes-and-its-implications"
   },
   {
-    "book_id": "55711670",
+    "book_id": "874938",
     "title": "Your Next Five Moves: Master the Art of Business Strategy",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1620572890l/55711670.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30892867/3bdf10cb59eb2e65fad9871fa17d631e09a1ea7a.jpeg",
     "author_name": "Patrick Bet-David",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/55711670/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/your-next-five-moves-master-the-art-of-business-strategy"
   },
   {
-    "book_id": "36548138",
+    "book_id": "330490",
     "title": "The 48 Laws of Power",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1510001919l/36548138._SX318_.jpg",
-    "author_name": "Robert Greene",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/36548138/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/32685821/94150fbb5bbb421abb545960b2537f0e8e2335a9.jpeg",
+    "author_name": "Robert Greene, Joost Elffers",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-48-laws-of-power"
   },
   {
-    "book_id": "25899336",
+    "book_id": "381825",
     "title": "When Breath Becomes Air",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1492677644l/25899336.jpg",
-    "author_name": "Paul Kalanithi",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/25899336/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/editions/5627427/1472171673776330-breath.jpg",
+    "author_name": "Paul Kalanithi, Abraham Verghese",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/when-breath-becomes-air"
   },
   {
-    "book_id": "62313346",
+    "book_id": "2605750",
     "title": "Excellent Advice for Living: Wisdom I Wish I'd Known Earlier",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1667852408l/62313346.jpg",
+    "book_large_image_url": "",
     "author_name": "Kevin Kelly",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/62313346/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/excellent-advice-for-living-wisdom-i-wish-id-known-earlier-wisdom-i-wish-id-known-earlier"
   },
   {
-    "book_id": "22138225",
-    "title": "To Kill a Mockingbird",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1427698656l/22138225.jpg",
+    "book_id": "149361",
+    "title": "To Kill A Mockingbird",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32422604/1e994e3a580b38fcb06b7c9d5dc0f19bd4f68eb6.jpeg",
     "author_name": "Harper Lee",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/22138225/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/to-kill-a-mockingbird"
   },
   {
-    "book_id": "35248417",
-    "title": "Everybody Lies",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1495997366l/35248417._SY475_.jpg",
-    "author_name": "Seth Stephens-Davidowitz",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/35248417/67012247"
+    "book_id": "431764",
+    "title": "Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are",
+    "book_large_image_url": "https://assets.hardcover.app/edition/10827846/580c599068f0559ef4849d142bb88a14c36a6f0e.jpeg",
+    "author_name": "Seth Stephens-Davidowitz, Steven Pinker",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/everybody-lies-big-data-new-data-and-what-the-internet-can-really-tell-us-about-who-we-really-are"
   },
   {
-    "book_id": "33414050",
+    "book_id": "898521",
     "title": "Tao of Charlie Munger: A Compilation of Quotes from Berkshire Hathaway's Vice Chairman on Life, Business, and the Pursuit of Wealth With Commentary by David Clark",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1482116278l/33414050._SX318_.jpg",
-    "author_name": "David      Clark",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/33414050/67012247"
+    "book_large_image_url": "",
+    "author_name": "David Clark",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/tao-of-charlie-munger-a-compilation-of-quotes-from-berkshire-hathaways-vice-chairman-on-life-business-and-the-pursuit-of-wealth-with-commentary-by-david-clark"
   },
   {
-    "book_id": "6588971",
+    "book_id": "1178983",
     "title": "The Mystery Method: How to Get Beautiful Women Into Bed",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328327012l/6588971.jpg",
-    "author_name": "Mystery",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6588971/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/31203599/5df13e3522d291eb4ec85c440ba4ecc1856a1dd2.jpeg",
+    "author_name": "Mystery, Chris Odom, Eric von Markovik., Neil Strauss",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-mystery-method"
   },
   {
-    "book_id": "34460521",
+    "book_id": "945236",
     "title": "Boundaries Updated and Expanded Edition: When to Say Yes, How to Say No To Take Control of Your Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506492507l/34460521._SY475_.jpg",
-    "author_name": "Henry Cloud",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34460521/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60100698/33e9b8196a214d60cd042f74e9ae9192e9802ddb.jpeg",
+    "author_name": "Henry Cloud, John Townsend",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/boundaries-updated-and-expanded-edition"
   },
   {
-    "book_id": "41721428",
+    "book_id": "431485",
     "title": "Can't Hurt Me: Master Your Mind and Defy the Odds",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1536184191l/41721428._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61546515/5ddf773ff71577c2033b79d47dcf01306d03b213.jpeg",
     "author_name": "David Goggins",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/41721428/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/cant-hurt-me"
   },
   {
-    "book_id": "12329637",
+    "book_id": "463612",
     "title": "Good Strategy Bad Strategy: The Difference and Why It Matters",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328310410l/12329637.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30381276/333b70915bf64026279b1ccde7586420d9559888.jpeg",
     "author_name": "Richard P. Rumelt",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/12329637/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/good-strategy-bad-strategy"
   },
   {
-    "book_id": "62323272",
-    "title": "Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect (The Unreasonable Hospitality Collection)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1662517531l/62323272._SY475_.jpg",
+    "book_id": "808536",
+    "title": "Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61156242/78a0e93f02ba78fafd0f03e925e630f8be5faf47.jpeg",
     "author_name": "Will Guidara",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/62323272/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/unreasonable-hospitality"
   },
   {
-    "book_id": "13022571",
+    "book_id": "436447",
     "title": "The Storytelling Animal: How Stories Make Us Human",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1338221763l/13022571.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/28551540/ddc9f6c350a1726887c930b0acadd0db90d36a99.jpeg",
     "author_name": "Jonathan Gottschall",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/13022571/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-storytelling-animal-how-stories-make-us-human"
   },
   {
-    "book_id": "45013646",
+    "book_id": "1530404",
     "title": "Shut Up and Listen!: Hard Business Truths that Will Help You Succeed",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1554889716l/45013646._SY475_.jpg",
-    "author_name": "Tilman Fertitta",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/45013646/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/31587176/c5ae53744153942962dbc0438d239e54e7988736.jpeg",
+    "author_name": "Tilman Fertitta, Jim Gray",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/shut-up-and-listen-hard-business-truths-that-will-help-you-succeed"
   },
   {
-    "book_id": "6449519",
+    "book_id": "84",
     "title": "The Ultimate Sales Machine: Turbocharge Your Business with Relentless Focus on 12 Key Strategies",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328314450l/6449519.jpg",
-    "author_name": "Chet Holmes",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6449519/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/3324652/ef174293ef92b83291096b18a72261a51725ea33.jpeg",
+    "author_name": "Chet Holmes, Jay Conrad Levinson, Michael E. Gerber",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-ultimate-sales-machine"
   },
   {
-    "book_id": "56128885",
+    "book_id": "983212",
     "title": "The Boutique: How To Start, Scale, And Sell A Professional Services Firm",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1606834215l/56128885._SX318_.jpg",
+    "book_large_image_url": "",
     "author_name": "Greg Alexander",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/56128885/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-boutique"
   },
   {
-    "book_id": "53654093",
-    "title": "The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1590830485l/53654093._SY475_.jpg",
+    "book_id": "427798",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "book_large_image_url": "https://assets.hardcover.app/edition/21490281/d9b48333ac7a69ebe0aa5573fe0ff032e6f97508.jpeg",
     "author_name": "Douglas Adams",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/53654093/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-hitchhikers-guide-to-the-galaxy"
   },
   {
-    "book_id": "42730295",
-    "title": "Conspiracy: A True Story of Power, Sex, and a Billionaire's Secret Plot to Destroy a Media Empire",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1553768326l/42730295.jpg",
+    "book_id": "47281",
+    "title": "Conspiracy: Peter Thiel, Hulk Hogan, Gawker, and the Anatomy of Intrigue",
+    "book_large_image_url": "https://assets.hardcover.app/edition/4918919/666c2cd25a29dbccf26a9fcfa3b5558ec6d62033.jpeg",
     "author_name": "Ryan Holiday",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/42730295/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/conspiracy"
   },
   {
-    "book_id": "43263498",
+    "book_id": "147340",
     "title": "Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1568864986l/43263498.jpg",
-    "author_name": "Kim Malone Scott",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/43263498/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7333175/223a591bee86613f87269b0010589a4f62368c1f.jpeg",
+    "author_name": "Kim Malone Scott, Kim Scott",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/radical-candor"
   },
   {
-    "book_id": "9344385",
+    "book_id": "11477",
     "title": "Who: The A Method for Hiring",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394316581l/9344385.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/3370804/3769b33ecc3dd4ddd8472f26fe0f3a36fbbabd65.jpeg",
     "author_name": "Geoff Smart",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/9344385/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/who"
   },
   {
-    "book_id": "51181015",
+    "book_id": "431486",
     "title": "The Psychology of Money",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1581443441l/51181015._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/30402080/2750873312297770.jpg",
     "author_name": "Morgan Housel",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/51181015/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-psychology-of-money"
   },
   {
-    "book_id": "13426124",
+    "book_id": "1288123",
     "title": "The Ten-Day MBA: A Step-By-Step Guide to Mastering the Skills Taught in America's Top Business Schools",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1634896774l/13426124._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60427141/e51367a2332ebaa3ce2ed47cd71b4c58b735fd4b.jpeg",
     "author_name": "Steven Silbiger",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/13426124/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-ten-day-mba-a-step-by-step-guide-to-mastering-the-skills-taught-in-americas-top-business-schools-1993"
   },
   {
-    "book_id": "27286963",
-    "title": "The Coaching Habit : Say Less, Ask More & Change the Way You Lead Forever",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1453945533l/27286963.jpg",
+    "book_id": "431918",
+    "title": "The Coaching Habit: Say Less, Ask More  Change the Way You Lead Forever",
+    "book_large_image_url": "https://assets.hardcover.app/edition/7402861/92e50f23-1d82-4729-a1b8-3b75efb787d5.jpg",
     "author_name": "Michael Bungay Stanier",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/27286963/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-coaching-habit"
   },
   {
-    "book_id": "23878688",
-    "title": "The 5 Love Languages: The Secret to Love That Lasts",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1432487272l/23878688._SY475_.jpg",
+    "book_id": "221181",
+    "title": "The Five Love Languages: The Secret to Love that Lasts",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59817261/80ef51bfcd27c55510ac941ca7831bbe5ee99a62.jpeg",
     "author_name": "Gary Chapman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/23878688/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-five-love-languages"
   },
   {
-    "book_id": "63102743",
+    "book_id": "3184939",
     "title": "Right Seats, Right People: A Leader's Guide to Hiring and Developing Top Performers",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1666751858l/63102743._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878064/74be8f539e97a2026a145f997b8a76fdcba4a752.jpeg",
     "author_name": "Jonathan D. Reynolds",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/63102743/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/right-seats-right-people"
   },
   {
-    "book_id": "23013858",
-    "title": "Rocket Fuel: The One Essential Combination That Will Get You More of What You Want from Your Business",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1413517617l/23013858.jpg",
-    "author_name": "Gino Wickman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/23013858/67012247"
+    "book_id": "437077",
+    "title": "Rocket Fuel",
+    "book_large_image_url": "https://assets.hardcover.app/edition/27275454/23013858._SX98_.jpg",
+    "author_name": "Gino Wickman, Mark C. Winters",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/rocket-fuel"
   },
   {
-    "book_id": "38597764",
-    "title": "The Infinite Game",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1518790449l/38597764._SY475_.jpg",
+    "book_id": "427705",
+    "title": "The Infinite Game: How Great Businesses Achieve Long-lasting Success",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4298238/b2a5e977adc308de2a3b07637cd2581774055dda.jpeg",
     "author_name": "Simon Sinek",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/38597764/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-infinite-game"
   },
   {
-    "book_id": "28114573",
-    "title": "The Way Things Work Now: From Levers to Lasers, Windmills to Wi-fi, a Visual Guide to the World of Machines",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1455764865l/28114573.jpg",
+    "book_id": "434216",
+    "title": "The Way Things Work",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/26693608/ab63fd7627f2a8307d562e9a304d395f9020be99.jpeg",
     "author_name": "David Macaulay",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/28114573/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-way-things-work"
   },
   {
-    "book_id": "39963165",
+    "book_id": "430015",
     "title": "Extreme Ownership: How U.S. Navy SEALs Lead and Win",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1524748524l/39963165._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/4568921/f2d10d2b2e76adbd13477c6ed2a462505375d2f0.jpeg",
     "author_name": "Jocko Willink",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/39963165/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/extreme-ownership"
   },
   {
-    "book_id": "125277346",
+    "book_id": "887303",
     "title": "Elon Musk",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1684447124l/125277346._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4441013/76975d24ca37d9d4606bb21476f426ac89e26664.jpeg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/125277346/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/elon-musk-2023"
   },
   {
-    "book_id": "31826058",
+    "book_id": "2251170",
     "title": "How to Be a Great Boss",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1472862928l/31826058._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/1950080/3a887d62caff238d17b01dd7f7511300bdf4413a.jpeg",
     "author_name": "Gino Wickman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/31826058/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/how-to-be-a-great-boss-2016"
   },
   {
-    "book_id": "40745",
+    "book_id": "285346",
     "title": "Mindset: The New Psychology of Success",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1436227012l/40745._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/30426874/7410896357309020.jpg",
     "author_name": "Carol S. Dweck",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/40745/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/mindset"
   },
   {
-    "book_id": "42428073",
-    "title": "Speed Reading: Learn to Read a 200+ Page Book in 1 Hour (Mental Performance)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1540369133l/42428073._SX318_.jpg",
+    "book_id": "787462",
+    "title": "Speed Reading: Learn to Read a 200+ Page Book in 1 Hour",
+    "book_large_image_url": "https://assets.hardcover.app/edition/33339370/d43f01516c43ab32b162762dfbcc1f49382489ce.jpeg",
     "author_name": "Kam Knight",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/42428073/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/speed-reading-learn-to-read-a-200-page-book-in-1-hour"
   },
   {
-    "book_id": "40135796",
+    "book_id": "846568",
     "title": "Historia de Colombia y sus oligarqu\u00edas",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1683245915l/40135796._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59999619/89c3f2185e4fb9e911b98c133a5c8893edbcf4ff.jpeg",
     "author_name": "Antonio Caballero",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/40135796/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/historia-de-colombia-y-sus-oligarquias"
   },
   {
-    "book_id": "61411425",
-    "title": "The Boy, The Mole, The Fox and The Horse - The Animated Story",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1669401640l/61411425._SX318_.jpg",
+    "book_id": "427756",
+    "title": "The Boy, the Mole, the Fox and the Horse",
+    "book_large_image_url": "https://assets.hardcover.app/edition/21014813/c45e522fe08214f9fea42343e802b579a451d414.jpeg",
     "author_name": "Charlie Mackesy",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/61411425/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-boy-the-mole-the-fox-and-the-horse"
   },
   {
-    "book_id": "30257963",
+    "book_id": "272075",
     "title": "12 Rules for Life: An Antidote to Chaos",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1512705866l/30257963.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/3852991/32c5a08d-4c2d-4ec3-9ddc-4f05cdfbb902.jpg",
     "author_name": "Jordan B. Peterson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/30257963/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/12-rules-for-life-an-antidote-to-chaos"
   },
   {
-    "book_id": "29093292",
+    "book_id": "427517",
     "title": "The Daily Stoic: 366 Meditations on Wisdom, Perseverance, and the Art of Living",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1462161080l/29093292.jpg",
-    "author_name": "Ryan Holiday",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/29093292/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/21246099/dbacaa72a0f8f37af7acdfcebde0b62bac81f33f.jpeg",
+    "author_name": "Ryan Holiday, Stephen Hanselman",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-daily-stoic"
   },
   {
-    "book_id": "20554127",
-    "title": "The Obstacle Is the Way: The Timeless Art of Turning Trials into Triumph",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1447351611l/20554127._SX318_.jpg",
+    "book_id": "360036",
+    "title": "The Obstacle is the Way: The Timeless Art of Turning Adversity to Advantage",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/43298322/8a1fe15ef772beaf1c04d7d385ad057c097e5b9a.jpeg",
     "author_name": "Ryan Holiday",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/20554127/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-obstacle-is-the-way"
   },
   {
-    "book_id": "43908943",
+    "book_id": "3184943",
     "title": "Abraham Lincoln: The Making of America #3",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1550354587l/43908943._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878065/b731c7dbba8178632875a8320f2556225708c3fb.jpeg",
     "author_name": "Teri Kanefield",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/43908943/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/abraham-lincoln-the-making-of-america-3"
   },
   {
-    "book_id": "91781",
-    "title": "King, Warrior, Magician, Lover: Rediscovering the Archetypes of the Mature Masculine \u2015 A Classic Jungian Psychology Guide to Shadow Work",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1384259565l/91781.jpg",
-    "author_name": "Robert L. Moore",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/91781/67012247"
+    "book_id": "481060",
+    "title": "King, Warrior, Magician, Lover: Rediscovering the Archetypes of the Mature Masculine",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30421044/8c7322be031bf775d49afabc85ff16e82dc5e70b.jpeg",
+    "author_name": "Robert L. Moore, Doug Gillette",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/king-warrior-magician-lover"
   },
   {
-    "book_id": "18886376",
-    "title": "Traction: Get a Grip on Your Business",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1385141177l/18886376.jpg",
+    "book_id": "432079",
+    "title": "Traction",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30453152/content.jpeg",
     "author_name": "Gino Wickman",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/18886376/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/traction-2012"
   },
   {
-    "book_id": "13542853",
+    "book_id": "129826",
     "title": "Trust Me, I'm Lying: Confessions of a Media Manipulator",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1340124369l/13542853.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30400547/f0aa7382c1ee84d04b73c36b20517da50e8155d2.jpeg",
     "author_name": "Ryan Holiday",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/13542853/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/trust-me-im-lying"
   },
   {
-    "book_id": "35088756",
+    "book_id": "432571",
     "title": "Leonardo da Vinci",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1538302513l/35088756.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/108090/d9088390d974debec7d14fe5fb01691be7f2c613.jpeg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/35088756/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/leonardo-da-vinci"
   },
   {
-    "book_id": "26229106",
+    "book_id": "702756",
     "title": "The Go-Giver: A Little Story About a Powerful Business Idea",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1441424054l/26229106._SY475_.jpg",
-    "author_name": "Bob Burg",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/26229106/67012247"
+    "book_large_image_url": "",
+    "author_name": "Bob Burg, John David Mann",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-go-giver-a-little-story-about-a-powerful-business-idea"
   },
   {
-    "book_id": "28676166",
-    "title": "Let My People Go Surfing: The Education of a Reluctant Businessman--Including 10 More Years of Business Unusual",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1473363298l/28676166._SX318_.jpg",
+    "book_id": "377468",
+    "title": "Let My People Go Surfing: The Education of a Reluctant Businessman",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4533499/9dca5e24ca3c2dcc4fa4a88ff9511e3abfd942c3.jpeg",
     "author_name": "Yvon Chouinard",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/28676166/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/let-my-people-go-surfing"
   },
   {
-    "book_id": "55148500",
-    "title": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1598580480l/55148500._SY475_.jpg",
+    "book_id": "447143",
+    "title": "The Almanack Of Naval Ravikant",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/390443/4bbc2821a2f95446964a8797b236240bbb1ee9af.jpeg",
     "author_name": "Eric Jorgenson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/55148500/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-almanack-of-naval-ravikant"
   },
   {
-    "book_id": "18077903",
+    "book_id": "155928",
     "title": "Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1400863577l/18077903.jpg",
-    "author_name": "Ed Catmull",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/18077903/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7332982/17aafae12bc5ec5cde2e28ffafa4a457ad6c0f63.jpeg",
+    "author_name": "Ed Catmull, Amy    Wallace",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/creativity-inc"
   },
   {
-    "book_id": "35088",
+    "book_id": "336970",
     "title": "SeinLanguage",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1389658939l/35088.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/24618316/bc9de95931f7f621a16174ec52f1bb00f6e7d1ac.jpeg",
     "author_name": "Jerry Seinfeld",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/35088/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/seinlanguage"
   },
   {
-    "book_id": "6516450",
+    "book_id": "263038",
     "title": "What the Dog Saw and Other Adventures",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344263875l/6516450.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/28433254/dca3f9796083ca23b100a709f9779248e518f6f6.jpeg",
     "author_name": "Malcolm Gladwell",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6516450/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/what-the-dog-saw-and-other-adventures"
   },
   {
-    "book_id": "3828382",
+    "book_id": "379254",
     "title": "Tribes: We Need You to Lead Us",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347711639l/3828382.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/2984286/c61ffe998fee90c7b04511a4dcb397dfdedfee46.jpeg",
     "author_name": "Seth Godin",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/3828382/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/tribes"
   },
   {
-    "book_id": "6444424",
-    "title": "The 4-Hour Workweek: Escape 9-5, Live Anywhere, and Join the New Rich",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394578573l/6444424.jpg",
+    "book_id": "797893",
+    "title": "The 4-Hour Work Week: Escape the 9-5, Live Anywhere and Join the New Rich",
+    "book_large_image_url": "https://assets.hardcover.app/edition/5528857/33ceaea635606a1637e571993ca2c13dbc79a895.jpeg",
     "author_name": "Timothy Ferriss",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/6444424/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-4-hour-work-week"
   },
   {
-    "book_id": "905",
+    "book_id": "442155",
     "title": "The Inner Game of Tennis: The Classic Guide to the Mental Side of Peak Performance",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1750018611l/905._SY475_.jpg",
-    "author_name": "W. Timothy Gallwey",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/905/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/40675138/8bdf185f2af07fdd3bfd5dcb952118524d8c2ea0.jpeg",
+    "author_name": "W. Timothy Gallwey, Zach Kleinman, Pete Carroll",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-inner-game-of-tennis"
   },
   {
-    "book_id": "54950597",
+    "book_id": "427699",
     "title": "Greenlights",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1597472848l/54950597._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30441164/ba5b643d3f6c338014490129085f5ef6a8940327.jpeg",
     "author_name": "Matthew McConaughey",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/54950597/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/greenlights"
   },
   {
-    "book_id": "6512869",
-    "title": "The Power of Now: A Guide to Spiritual Enlightenment",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1560757089l/6512869._SY475_.jpg",
+    "book_id": "1536463",
+    "title": "Power of Now",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31594446/d94fb5d1-b5f2-4ddf-b70b-8c29ff55a3f8.jpg",
     "author_name": "Eckhart Tolle",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6512869/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/power-of-now"
   },
   {
-    "book_id": "11923102",
-    "title": "Good to Great: Why Some Companies Make the Leap...and Others Don't",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328348461l/11923102.jpg",
-    "author_name": "Jim Collins",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/11923102/67012247"
+    "book_id": "385066",
+    "title": "Good to Great",
+    "book_large_image_url": "https://assets.hardcover.app/edition/9101110/aa8f617819ddfefb929a17e38f14fee47667254f.jpeg",
+    "author_name": "James C. Collins",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/good-to-great-2001"
   },
   {
-    "book_id": "60616246",
-    "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1647263101l/60616246._SY475_.jpg",
+    "book_id": "428023",
+    "title": "Atomic habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "book_large_image_url": "https://assets.hardcover.app/edition/12605395/629717fe-df46-40b8-8529-dca0323bf699.jpg",
     "author_name": "James Clear",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/60616246/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/atomic-habits"
   },
   {
-    "book_id": "60133177",
+    "book_id": "648030",
     "title": "The Pathless Path; Imagining a New Story for Work and Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1642528677l/60133177._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878067/576ffe79f3ddaf2c90fb152f8077c00b58a7bff7.jpeg",
     "author_name": "Paul  Millerd",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/60133177/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-pathless-path-imagining-a-new-story-for-work-and-life-2022"
   },
   {
-    "book_id": "45166937",
+    "book_id": "432202",
     "title": "Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555591852l/45166937._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/31066551/d3f14410f45c6339a61780b22d52c3bed04e336f.jpeg",
     "author_name": "April Dunford",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/45166937/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/obviously-awesome"
   },
   {
-    "book_id": "28178146",
+    "book_id": "80661",
     "title": "The Art of War",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1449910572l/28178146._SY475_.jpg",
-    "author_name": "Sun Tzu",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/28178146/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/28837755/8846adff-8f6d-4180-91ad-008d735ea86e.jpg",
+    "author_name": "Sun Tzu, Thomas Cleary",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-art-of-war"
   },
   {
-    "book_id": "25674869",
+    "book_id": "547211",
+    "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30604351/44082333d3d25ce26b290cb47e0f6c67042e38a1.jpeg",
+    "author_name": "Adam Smith, Kathryn Sutherland",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/wealth-of-nations"
+  },
+  {
+    "book_id": "3184942",
     "title": "Of Time and The River: A Fictionalized Autobiography of Passion, Loss, and the Hunger for Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1433561524l/25674869._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878070/f5ee8c4219c1a42dd1099a6ef0464ac6b6f395d5.jpeg",
     "author_name": "Thomas Wolfe",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/25674869/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/of-time-and-the-river-a-fictionalized-autobiography-of-passion-loss-and-the-hunger-for-life"
   },
   {
-    "book_id": "23441337",
-    "title": "The Wealth of Nations (Illustrated)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1435343824l/23441337._SY475_.jpg",
-    "author_name": "Adam Smith",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/23441337/67012247"
-  },
-  {
-    "book_id": "43848929",
-    "title": "Talking to Strangers: What We Should Know About the People We Don't Know",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1549393502l/43848929._SX318_.jpg",
+    "book_id": "427448",
+    "title": "Talking to Strangers: What We Should Know About the People We Don\u2019t Know",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7332589/e64cabd9ef557abd63ce93c18dd71ba6a4fb9949.jpeg",
     "author_name": "Malcolm Gladwell",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/43848929/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/talking-to-strangers"
   },
   {
-    "book_id": "40571055",
-    "title": "El sutil arte de que te importe un carajo",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1532541888l/40571055._SY475_.jpg",
+    "book_id": "242987",
+    "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/39792230/703e1ead0915ce19bc07da55049957ed22605b5d.jpeg",
     "author_name": "Mark Manson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/40571055/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-subtle-art-of-not-giving-a-f-ck"
   },
   {
-    "book_id": "1995421",
-    "title": "Seeking Wisdom: From Darwin To Munger",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1330087550l/1995421.jpg",
+    "book_id": "447190",
+    "title": "Seeking Wisdom",
+    "book_large_image_url": "https://assets.hardcover.app/edition/28133234/9671797-L.jpg",
     "author_name": "Peter Bevelin",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/1995421/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/seeking-wisdom"
   },
   {
-    "book_id": "40909435",
+    "book_id": "427533",
     "title": "Tim Cook: The Genius Who Took Apple to the Next Level",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1543270848l/40909435.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/36306166/168233cdf2ca42ff657a82e0246100c74733b061.jpeg",
     "author_name": "Leander Kahney",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/40909435/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/tim-cook"
   },
   {
-    "book_id": "30753724",
-    "title": "Shoe Dog: A Memoir by the Creator of Nike",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1524176449l/30753724._SY475_.jpg",
-    "author_name": "Phil Knight",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/30753724/67012247"
+    "book_id": "427618",
+    "title": "Shoe Dog: A Memoir by the Creator of NIKE",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7333013/14523df257ed3dc8bdca890f6a92ae519d1bd00f.jpeg",
+    "author_name": "Phil Knight, Norbert Leo Butz",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/shoe-dog"
   },
   {
-    "book_id": "40501186",
-    "title": "H\u00e1bitos de ricos: Nuevas ideas para alcanzar la libertad financiera / Habits of the Rich (Spanish Edition)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1563413044l/40501186.jpg",
-    "author_name": "Juan Diego G\u00f3mez G\u00f3mez",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/40501186/67012247"
+    "book_id": "3184945",
+    "title": "H\u00e1bitos de ricos: Nuevas ideas para alcanzar la libertad financiera / Habits of the Rich",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878072/97bd657e7c718772210dc19f4d6f2a42844efa66.jpeg",
+    "author_name": "Juan Diego G\u00f3mez",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/habitos-de-ricos-nuevas-ideas-para-alcanzar-la-libertad-financiera-habits-of-the-rich"
   },
   {
-    "book_id": "7440029",
+    "book_id": "500327",
     "title": "The Little Big Things: 163 Ways to Pursue EXCELLENCE",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348108254l/7440029.jpg",
+    "book_large_image_url": "",
     "author_name": "Tom Peters",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/7440029/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-little-big-things-163-ways-to-pursue-excellence"
   },
   {
-    "book_id": "9268612",
+    "book_id": "432566",
     "title": "The Prince",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328706998l/9268612.jpg",
-    "author_name": "Niccol\u00f2 Machiavelli",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/9268612/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/1627896/719b9a5245aef3e6aba493aa58bf8e5c643a2889.jpeg",
+    "author_name": "Niccol\u00f2 Machiavelli, George Bull, George Bull, Anthony Grafton",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-prince"
   },
   {
-    "book_id": "20549990",
+    "book_id": "1310898",
     "title": "The House of Getty",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1389735323l/20549990.jpg",
+    "book_large_image_url": "",
     "author_name": "Russell Miller",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/20549990/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-house-of-getty"
   },
   {
-    "book_id": "45614036",
-    "title": "Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1557300030l/45614036._SY475_.jpg",
+    "book_id": "434175",
+    "title": "Six Easy Pieces: Essentials of Physics By Its Most Brilliant Teacher",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/36306512/74c38ab9d69be3267e6ac94175dc1030fc7f1475.jpeg",
     "author_name": "Richard P. Feynman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/45614036/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/six-easy-pieces"
   },
   {
-    "book_id": "39103336",
+    "book_id": "431229",
     "title": "21 Lessons for the 21st Century",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1624233715l/39103336._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30402213/94129fcb-4279-4978-8adf-ea3835b8aa9d.jpg",
     "author_name": "Yuval Noah Harari",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/39103336/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/21-lessons-for-the-21st-century"
   },
   {
-    "book_id": "56653954",
+    "book_id": "2969004",
     "title": "Viva the Entrepreneur: Founding, Scaling, and Raising Venture Capital in Latin America",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1610523245l/56653954._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4276520/476a4bdecabbf15ff2c111a14fa9a065f127b586.jpeg",
     "author_name": "Brian Requarth",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/56653954/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/viva-the-entrepreneur"
   },
   {
-    "book_id": "18931341",
+    "book_id": "430358",
     "title": "The One Thing: The Surprisingly Simple Truth Behind Extraordinary Results",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394617102l/18931341.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30401551/992f3da0-f445-4e3f-8e85-550e64a380eb.jpg",
     "author_name": "Gary Keller",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/18931341/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-one-thing"
   },
   {
-    "book_id": "26811738",
-    "title": "Platform Revolution: How Networked Markets Are Transforming the Economy and How to Make Them Work for You",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1443150260l/26811738._SY475_.jpg",
-    "author_name": "Geoffrey G. Parker",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/26811738/67012247"
+    "book_id": "734922",
+    "title": "Platform Revolution: How Networked Markets Are Transforming the Economy and How to Make Them Work for You: How Networked Markets Are Transforming the Economy\u2015and How to Make Them Work for You",
+    "book_large_image_url": "",
+    "author_name": "Geoffrey G. Parker, Marshall W. Van Alstyne, Sangeet Paul Choudary",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/platform-revolution-how-networked-markets-are-transforming-the-economy-and-how-to-make-them-work-for-you-how-networked-markets-are-transforming-the-economy-and-how-to-make-them-work-for-you"
   },
   {
-    "book_id": "40510378",
-    "title": "Leadership and Self-Deception: Getting out of the Box",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1528717992l/40510378._SY475_.jpg",
+    "book_id": "536315",
+    "title": "Leadership and Self-Deception: Getting Out of the Box",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4376329/570576e7c5d6d24080e7becc0313159e28dd1026.jpeg",
     "author_name": "The Arbinger Institute",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/40510378/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/leadership-and-self-deception-getting-out-of-the-box"
   },
   {
-    "book_id": "31139580",
+    "book_id": "438324",
     "title": "Hit Refresh: The Quest to Rediscover Microsoft's Soul and Imagine a Better Future for Everyone",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506565706l/31139580.jpg",
-    "author_name": "Satya Nadella",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/31139580/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/30437709/024d0521d050cc10e267d7d064ee00fc1018072c.jpeg",
+    "author_name": "Satya Nadella, Greg Shaw, Jill Tracie Nichols",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/hit-refresh"
   },
   {
-    "book_id": "35558933",
+    "book_id": "223656",
     "title": "The Four Agreements: A Practical Guide to Personal Freedom",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1498854948l/35558933.jpg",
-    "author_name": "Miguel Ruiz",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/35558933/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/31930157/94078f5c59fcf01c535a639d63ecaf20d5ed0cc5.jpeg",
+    "author_name": "Miguel Ruiz, Janet Mills",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-four-agreements"
   },
   {
-    "book_id": "40056618",
+    "book_id": "41363",
     "title": "Building a StoryBrand: Clarify Your Message So Customers Will Listen",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1525717958l/40056618._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/1416948/7f9429d9a18306ab44a81a8203f6e1dcff2e4922.jpeg",
     "author_name": "Donald Miller",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/40056618/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/building-a-storybrand"
   },
   {
-    "book_id": "19437999",
+    "book_id": "431746",
     "title": "The Untethered Soul: The Journey Beyond Yourself",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386928090l/19437999.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/14844603/68861b71cda601ab21a2d7a31c1746afcd69ab45.jpeg",
     "author_name": "Michael A. Singer",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/19437999/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-untethered-soul"
   },
   {
-    "book_id": "20657434",
+    "book_id": "431954",
     "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1391109084l/20657434.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/29262771/a444d69963297cbb1fce2786dcad9619cbae2802.jpeg",
     "author_name": "Ben Horowitz",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/20657434/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-hard-thing-about-hard-things"
   },
   {
-    "book_id": "9803995",
-    "title": "Surely You're Joking, Mr. Feynman!  Adventures of a Curious Character",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328364898l/9803995.jpg",
-    "author_name": "Richard P. Feynman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/9803995/67012247"
+    "book_id": "428153",
+    "title": "Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",
+    "book_large_image_url": "https://assets.hardcover.app/edition/20927124/a9a5b20e0f9cdb341b08a0f508a334bb6d4f49d1.jpeg",
+    "author_name": "Richard P. Feynman, Raymond Todd",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/surely-youre-joking-mr-feynman-adventures-of-a-curious-character"
   },
   {
-    "book_id": "37559166",
-    "title": "Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1524298784l/37559166._SY475_.jpg",
-    "author_name": "John Doerr",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/37559166/67012247"
+    "book_id": "427907",
+    "title": "Measure What Matters: OKRs: The Simple Idea that Drives 10x Growth",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30390671/f0dc1747d0402927927f37098e147f1ec65c98aa.jpeg",
+    "author_name": "John Doerr, Kris Duggan",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/measure-what-matters"
   },
   {
-    "book_id": "29369213",
-    "title": "Peak: Unleashing Your Inner Champion Through Revolutionary Methods for Skill Acquisition and Performance Enhancement in Work, Sports, and Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1456787458l/29369213._SY475_.jpg",
-    "author_name": "K. Anders Ericsson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/29369213/67012247"
+    "book_id": "427696",
+    "title": "Peak: Secrets from the New Science of Expertise",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59529496/5330348ac12263c6829ec594735d860a6e6624ed.jpeg",
+    "author_name": "K. Anders Ericsson, Robert Pool",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/peak"
   },
   {
-    "book_id": "18740705",
+    "book_id": "1118434",
     "title": "The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1393447331l/18740705.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60289323/fe831c2c2d871e9479dbc0aa22704af13e14b6ea.jpeg",
     "author_name": "William N. Thorndike Jr.",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/18740705/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-outsiders-eight-unconventional-ceos-and-their-radically-rational-blueprint-for-success-2012"
   },
   {
-    "book_id": "324750",
+    "book_id": "467683",
     "title": "High Output Management",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347800461l/324750.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/1401981/a6dfa86b94efa66a6bb700ae0d863535c22a1933.jpeg",
     "author_name": "Andrew S. Grove",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/324750/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/high-output-management"
   },
   {
-    "book_id": "15992204",
-    "title": "The Righteous Mind: Why Good People are Divided by Politics and Religion",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724159901l/15992204.jpg",
+    "book_id": "100774",
+    "title": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30399569/2fbdfe88-1573-4c99-8e0a-90a2dd44b6f0.jpg",
     "author_name": "Jonathan Haidt",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/15992204/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-righteous-mind"
   },
   {
-    "book_id": "17906245",
-    "title": "Hyperbole and a Half",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1431427099l/17906245.jpg",
+    "book_id": "60003",
+    "title": "Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7333053/5e43aa029226276fce410a18ae039bf61226db75.jpeg",
     "author_name": "Allie Brosh",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/17906245/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/hyperbole-and-a-half"
   },
   {
-    "book_id": "22756785",
+    "book_id": "720798",
     "title": "Business Adventures: Twelve Classic Tales from the World of Wall Street",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1428697291l/22756785.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59850016/d31431fa28d950ecc1ef867b7b7c6dccdcf9b4a4.jpeg",
     "author_name": "John Brooks",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/22756785/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/business-adventures-twelve-classic-tales-from-the-world-of-wall-street"
   },
   {
-    "book_id": "10916738",
-    "title": "What Do You Care What Other People Think?: Further Adventures of a Curious Character",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328324359l/10916738.jpg",
+    "book_id": "439682",
+    "title": "\"What Do You Care What Other People Think?\": Further Adventures of a Curious Character",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/24941973/4cd1583b6b4a2478c122e30aa32cfc476d248166.jpeg",
     "author_name": "Richard P. Feynman",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/10916738/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/what-do-you-care-what-other-people-think-further-adventures-of-a-curious-character"
   },
   {
-    "book_id": "36549693",
+    "book_id": "3184946",
     "title": "Happy Island: A New Uncle William Story",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1510020960l/36549693._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878073/b0976bebb6e93ecf46208835e4c7028e44de9708.jpeg",
     "author_name": "Jennette Lee",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/36549693/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/happy-island"
   },
   {
-    "book_id": "21954673",
-    "title": "La sociedad del cansancio",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1398025928l/21954673.jpg",
-    "author_name": "Byung-Chul Han",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/21954673/67012247"
+    "book_id": "429888",
+    "title": "Never Split the Difference: Negotiating As If Your Life Depended On It",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7332912/45dbb1b3a1c08e2e96297a4eda626c87ddbd8da9.jpeg",
+    "author_name": "Chris Voss, Tahl Raz",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/never-split-the-difference"
   },
   {
-    "book_id": "29555865",
-    "title": "Never Split the Difference: Negotiating as if Your Life Depended on It",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1458427910l/29555865._SX318_.jpg",
-    "author_name": "Chris Voss",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/29555865/67012247"
-  },
-  {
-    "book_id": "48691943",
+    "book_id": "812734",
     "title": "The Great CEO Within: The Tactical Guide to Company Building",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1572993319l/48691943.jpg",
-    "author_name": "Matt Mochary",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/48691943/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59961118/2b9268b6fde5d3c9a881e4f9d5dd88928c5fc428.jpeg",
+    "author_name": "Matt Mochary, Alex MacCaw, Misha Talavera",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-great-ceo-within-the-tactical-guide-to-company-building"
   },
   {
-    "book_id": "41943000",
+    "book_id": "485772",
     "title": "The 1-Page Marketing Plan: Get New Customers, Make More Money, And Stand out From The Crowd",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1537338349l/41943000._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30431249/27e1ae7a03067f4a1a622d81dc64952f2fe31328.jpeg",
     "author_name": "Allan Dib",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/41943000/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-1-page-marketing-plan"
   },
   {
-    "book_id": "46272490",
+    "book_id": "2525604",
     "title": "Margin of Trust: The Berkshire Business Model",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1560370668l/46272490._SY475_.jpg",
-    "author_name": "Lawrence Cunningham",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/46272490/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/32820564/a6eaab1a79f4a4bb27554b8c63f23ef086d8c57c.jpeg",
+    "author_name": "Lawrence Cunningham, Stephanie Cuba",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/margin-of-trust"
   },
   {
-    "book_id": "13368996",
+    "book_id": "2799259",
     "title": "Users, Not Customers: Who Really Determines the Success of Your Business",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328331900l/13368996.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4036793/c10d7cb6086c77b4756d3a54f613c21ccce1ce20.jpeg",
     "author_name": "Aaron Shapiro",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/13368996/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/users-not-customers"
   },
   {
-    "book_id": "22063607",
-    "title": "The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1399735752l/22063607.jpg",
+    "book_id": "11847",
+    "title": "The Innovators: How a Group of Hackers, Geniuses and Geeks Created the Digital Revolution",
+    "book_large_image_url": "https://assets.hardcover.app/edition/2785231/0cc80144e76cbd1f2f500fc9be788f0642296b09.jpeg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/22063607/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-innovators"
   },
   {
-    "book_id": "45325040",
+    "book_id": "1824953",
     "title": "Los muiscas",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556490920l/45325040._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/126758/7e1265d197252b0b184016e1f2fd1143eb7e526d.jpeg",
     "author_name": "Carl Henrik Langebaek",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/45325040/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/los-muiscas-2019"
   },
   {
-    "book_id": "30841991",
+    "book_id": "1512706",
     "title": "Sensemaking: The Power of the Humanities in the Age of the Algorithm",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1481042350l/30841991.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31566849/8e3465790d17af1fc49e9f24b6dee777df8d8f18.jpeg",
     "author_name": "Christian Madsbjerg",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/30841991/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/sensemaking"
   },
   {
-    "book_id": "42118073",
-    "title": "Trillion Dollar Coach: The Leadership Playbook of Silicon Valley's Bill Campbell \u2015 A Bestselling Guide to Management and Mentorship",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1554279400l/42118073.jpg",
-    "author_name": "Eric Schmidt",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/42118073/67012247"
+    "book_id": "474711",
+    "title": "Trillion Dollar Coach: The Leadership Playbook of Silicon Valley's Bill Campbell",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30395904/4cbbac15-3219-4538-ac21-4928191a211b.jpg",
+    "author_name": "Eric Schmidt, Jonathan Rosenberg, Alan Eagle",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/trillion-dollar-coach"
   },
   {
-    "book_id": "41025281",
+    "book_id": "3184948",
     "title": "Yellow. C\u00f3mo crear una cultura de servicio y ponerse la camiseta por los clientes",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1533175860l/41025281._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878078/85b7025aa66512d34a52d31d47299f8fabf1693b.jpeg",
     "author_name": "David G\u00f3mez G\u00f3mez",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/41025281/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/yellow-como-crear-una-cultura-de-servicio-y-ponerse-la-camiseta-por-los-clientes"
   },
   {
-    "book_id": "21463939",
-    "title": "What If? 10th Anniversary Edition: Serious Scientific Answers to Absurd Hypothetical Questions",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1762794814l/21463939._SX318_.jpg",
+    "book_id": "116827",
+    "title": "What If? Serious Scientific Answers to Absurd Hypothetical Questions",
+    "book_large_image_url": "https://assets.hardcover.app/edition/6690325/3e171478-ac40-4d1f-a646-d51b3193abd3.jpg",
     "author_name": "Randall Munroe",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/21463939/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/what-if-serious-scientific-answers-to-absurd-hypothetical-questions"
   },
   {
-    "book_id": "6581994",
+    "book_id": "156046",
     "title": "The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1390275301l/6581994.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30910097/58f99478c0e799ed9e9500abddd6403a3d00c606.jpeg",
     "author_name": "Michael E. Gerber",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6581994/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-e-myth-revisited"
   },
   {
-    "book_id": "39704901",
+    "book_id": "441336",
     "title": "Homo Deus: A Brief History of Tomorrow",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1624232683l/39704901._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30425557/3b67f74a7a1f38cdd9ce2941e2cc608229ff3492.jpeg",
     "author_name": "Yuval Noah Harari",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/39704901/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/homo-deus"
   },
   {
-    "book_id": "34946912",
-    "title": "The Manual: A Philosopher's Guide to Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1525038557l/34946912._SY475_.jpg",
-    "author_name": "Epictetus",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34946912/67012247"
+    "book_id": "445661",
+    "title": "The Manual",
+    "book_large_image_url": "https://assets.hardcover.app/edition/5159473/10093423-L.jpg",
+    "author_name": "Epictetus, Ancient Renewal, Sam Torode",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-manual"
   },
   {
-    "book_id": "20873740",
+    "book_id": "375634",
     "title": "Sapiens: A Brief History of Humankind",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1433930311l/20873740._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/1014761/175a425a-fb6c-4cb6-afdc-6e1818246f9d.jpg",
     "author_name": "Yuval Noah Harari",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/20873740/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/sapiens"
   },
   {
-    "book_id": "16160706",
-    "title": "Steal Like an Artist: 10 Things Nobody Told You About Being Creative",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1353393744l/16160706.jpg",
+    "book_id": "318669",
+    "title": "Steal Like an Artist",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4737507/bc564466bf1e75d6dea4ab4a77a0ae3b5d08e8a8.jpeg",
     "author_name": "Austin Kleon",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/16160706/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/steal-like-an-artist"
   },
   {
-    "book_id": "34816075",
+    "book_id": "500284",
     "title": "My Life and Work",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1491550912l/34816075._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/37101304/58201576ea3b4c46a722fdf842ce2b68c40bbd59.jpeg",
     "author_name": "Henry Ford",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/34816075/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/my-life-and-work"
   },
   {
-    "book_id": "40488122",
-    "title": "The Power of Habit: Why We Do What We Do in Life and Business",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1528381161l/40488122._SY475_.jpg",
+    "book_id": "1222090",
+    "title": "The Power of Habit: Why We Do What We do in Life and Business",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30742762/d9b0d9cb-ff1d-499d-b78b-0c1b30eba7fe.jpg",
     "author_name": "Charles Duhigg",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/40488122/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-power-of-habit"
   },
   {
-    "book_id": "25430578",
+    "book_id": "385474",
     "title": "Cure: A Journey into the Science of Mind Over Body",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1443812463l/25430578._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/15917431/618e6d99b6e89a0cdafa8f5668fa43c00f08320d.jpeg",
     "author_name": "Jo Marchant",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/25430578/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/cure-a-journey-into-the-science-of-mind-over-body"
   },
   {
-    "book_id": "34941133",
+    "book_id": "23633",
     "title": "Principles: Life and Work",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506862923l/34941133.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30401040/99a2cb2c0c09717eef9a6fe6d7534612c4ced9f7.jpeg",
     "author_name": "Ray Dalio",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34941133/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/principles"
   },
   {
-    "book_id": "8325802",
+    "book_id": "427412",
     "title": "Letters from a Stoic",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328327029l/8325802.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4191957/0484358b88391d5ec162e44968f88f0e978aaedc.jpeg",
     "author_name": "Seneca",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/8325802/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/letters-from-a-stoic"
   },
   {
-    "book_id": "40538194",
-    "title": "High Growth Handbook: Scaling Startups From 10 to 10,000 People",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1529140496l/40538194._SX318_.jpg",
+    "book_id": "427616",
+    "title": "High Growth Handbook",
+    "book_large_image_url": "https://assets.hardcover.app/editions/781664/2354856515461570.png",
     "author_name": "Elad Gil",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/40538194/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/high-growth-handbook"
   },
   {
-    "book_id": "18749286",
+    "book_id": "69642",
     "title": "How to Get Rich: One of the World's Greatest Entrepreneurs Shares His Secrets",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1383453917l/18749286.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/11743066/d4f3ab59f248e9a5d1c66f1b86fa35b0955149b3.jpeg",
     "author_name": "Felix Dennis",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/18749286/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/how-to-get-rich"
   },
   {
-    "book_id": "18936229",
+    "book_id": "327048",
     "title": "The Lessons of History",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1385330016l/18936229.jpg",
-    "author_name": "Will Durant",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/18936229/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/editions/30407000/55822000874270.jpg",
+    "author_name": "Will Durant, Ariel Durant",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-lessons-of-history"
   },
   {
-    "book_id": "32809558",
+    "book_id": "669313",
     "title": "Jobs to be Done: Theory to Practice",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1477818616l/32809558._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30654396/2162a942-c07a-4907-a1bd-a59f163c7fbc.jpg",
     "author_name": "Anthony W. Ulwick",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/32809558/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/jobs-to-be-done-theory-to-practice"
   },
   {
-    "book_id": "9808804",
+    "book_id": "375582",
     "title": "Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of his Time",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1428913627l/9808804.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59966556/b4faa5cc4ce75c16678e8873ee34ed812ef0dcaa.jpeg",
     "author_name": "Dava Sobel",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/9808804/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/longitude"
   },
   {
-    "book_id": "8622058",
+    "book_id": "136692",
     "title": "The Remains of the Day",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1360824510l/8622058.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/28184720/69b94f6c-9fed-4626-a31e-a61c78d626f6.jpg",
     "author_name": "Kazuo Ishiguro",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/8622058/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-remains-of-the-day"
   },
   {
-    "book_id": "20510555",
+    "book_id": "527876",
     "title": "When I Stop Talking, You'll Know I'm Dead: Useful Stories from a Persuasive Man",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1440523170l/20510555._SY475_.jpg",
-    "author_name": "Jerry Weintraub",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/20510555/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59553345/6c456eebf2674af1fecfc111d8cba56c6e785bec.jpeg",
+    "author_name": "Jerry Weintraub, Rich Cohen, George Clooney",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/when-i-stop-talking-youll-know-im-dead"
   },
   {
-    "book_id": "19256071",
-    "title": "Blink: The Power of Thinking Without Thinking",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386405435l/19256071.jpg",
+    "book_id": "191614",
+    "title": "Blink",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30441072/1c826956-cc79-4375-a80b-72819c6be70f.jpg",
     "author_name": "Malcolm Gladwell",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/19256071/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/blink"
   },
   {
-    "book_id": "17788553",
+    "book_id": "726683",
     "title": "Mastermind: How to Think Like Sherlock Holmes",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1374759211l/17788553.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59857891/11802c676dd9e150e673baabfb7062671ecf3479.jpeg",
     "author_name": "Maria Konnikova",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/17788553/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/mastermind-how-to-think-like-sherlock-holmes"
   },
   {
-    "book_id": "39674332",
-    "title": "It Doesn't Have to be Crazy at Work",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523530659l/39674332._SY475_.jpg",
-    "author_name": "Jason Fried",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/39674332/67012247"
+    "book_id": "13418",
+    "title": "It Doesn't Have to Be Crazy at Work",
+    "book_large_image_url": "https://assets.hardcover.app/edition/30400337/c87c39d0c1c6a4e57612e9dcfe48bc91e2d07633.jpeg",
+    "author_name": "Jason Fried, David Heinemeier Hansson",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/it-doesnt-have-to-be-crazy-at-work"
   },
   {
-    "book_id": "17204679",
+    "book_id": "495645",
     "title": "Man's Search for Meaning",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1357174224l/17204679.jpg",
-    "author_name": "Viktor E. Frankl",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/17204679/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/30443934/9e06b9cfae5eb17e4d071c9caaeda029fcf353df.jpeg",
+    "author_name": "Viktor E. Frankl, Gordon W. Allport",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/mans-search-for-meaning"
   },
   {
-    "book_id": "19031590",
+    "book_id": "33148",
     "title": "Einstein: His Life and Universe",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1533833071l/19031590._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32927663/1514e8ba-bd8c-4ac7-ad60-a29f2dc41e6d.jpg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/19031590/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/einstein"
   },
   {
-    "book_id": "12086102",
+    "book_id": "432544",
     "title": "Einstein's Dreams",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1474008392l/12086102._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/38928467/b4523c1693fdb189dbcc518a15bbfb8754b0986c.jpeg",
     "author_name": "Alan Lightman",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/12086102/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/einsteins-dreams"
   },
   {
-    "book_id": "19823694",
+    "book_id": "2459793",
     "title": "The Old Man and the Sea",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556373889l/19823694._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4515554/808cf20566ea53d4113d3094a4d8e95425ad03a9.jpeg",
     "author_name": "Ernest Hemingway",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/19823694/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-old-man-and-the-sea"
   },
   {
-    "book_id": "31452957",
+    "book_id": "430042",
     "title": "Tribe: On Homecoming and Belonging",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1471282973l/31452957._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/30192566/bc3f68e0b1f64210e08914e274268cf4c8505479.jpeg",
     "author_name": "Sebastian Junger",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/31452957/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/tribe"
   },
   {
-    "book_id": "20236163",
+    "book_id": "39192",
     "title": "The Sun Also Rises",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556373869l/20236163._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/26368002/7943617386022284.jpg",
     "author_name": "Ernest Hemingway",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/20236163/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/the-sun-also-rises"
   },
   {
-    "book_id": "6519719",
+    "book_id": "377193",
     "title": "The Great Gatsby",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1356107649l/6519719.jpg",
-    "author_name": "F. Scott Fitzgerald",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6519719/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/edition/20216419/2a81c52c-7cf2-4477-9bfc-726d0c69f43e.jpg",
+    "author_name": "F. Scott Fitzgerald, Jesmyn Ward",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-great-gatsby"
   },
   {
-    "book_id": "8659430",
+    "book_id": "255450",
     "title": "Autobiography of a Yogi",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328343274l/8659430.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/15662002/805448-L.jpg",
     "author_name": "Paramahansa Yogananda",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/8659430/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/autobiography-of-a-yogi"
   },
   {
-    "book_id": "12816830",
+    "book_id": "374018",
     "title": "Steve Jobs",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328319236l/12816830.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/editions/3137059/3507667057272976-61d7gLTQ4bL._SL1000_.jpg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/12816830/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/steve-jobs"
   },
   {
-    "book_id": "33866866",
+    "book_id": "480657",
     "title": "The Upstarts: How Uber, Airbnb, and the Killer Companies of the New Silicon Valley Are Changing the World",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1484546472l/33866866._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/2334623/0b833e2bd8f1a5dea42116a609328a6311d815f4.jpeg",
     "author_name": "Brad Stone",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/33866866/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-upstarts"
   },
   {
-    "book_id": "35413288",
+    "book_id": "645753",
     "title": "Meditations",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1497226525l/35413288._SY475_.jpg",
-    "author_name": "Marcus Aurelius",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/35413288/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878093/4078fd4a726abf26a84993fab3d31e54d73c7390.jpeg",
+    "author_name": "Marcus Aurelius, George Long, Duncan Steen",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/meditations-7b14d17e-34b4-4ca9-a01d-34dae7c2d10b"
   },
   {
-    "book_id": "197315",
+    "book_id": "103447",
     "title": "Prufrock and Other Observations",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347955075l/197315.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/3641946/cf63e34f8167084e4f083af107388e07080b7a12.jpeg",
     "author_name": "T.S. Eliot",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/197315/67012247"
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/prufrock-and-other-observations"
   },
   {
-    "book_id": "29428533",
+    "book_id": "427605",
     "title": "Ego Is the Enemy",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1457263853l/29428533._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/6693242/cb1682b62b207e49d4475236d402038bdda1324a.jpeg",
     "author_name": "Ryan Holiday",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/29428533/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/ego-is-the-enemy"
   },
   {
-    "book_id": "6571744",
-    "title": "Influence: The Psychology of Persuasion (Collins Business Essentials Book 16)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328323681l/6571744.jpg",
+    "book_id": "249473",
+    "title": "Influence: The Psychology of Persuasion",
+    "book_large_image_url": "https://assets.hardcover.app/edition/18322754/c2025cc19ab98ad6979e1df0aad8af610d712f3c.jpeg",
     "author_name": "Robert B. Cialdini",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6571744/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/influence"
   },
   {
-    "book_id": "6329461",
-    "title": "Benjamin Franklin:  An American Life",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328308523l/6329461.jpg",
+    "book_id": "428130",
+    "title": "Benjamin Franklin: An American Life",
+    "book_large_image_url": "https://assets.hardcover.app/edition/27260376/d58ea7114b78de02d4db728cbeb7e23cf68fbb0a.jpeg",
     "author_name": "Walter Isaacson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/6329461/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/benjamin-franklin-an-american-life"
   },
   {
-    "book_id": "34528055",
+    "book_id": "431063",
     "title": "The Art Spirit",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1489180964l/34528055._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/23036960/2a8426af9a61e57bf60e9820ca8920b8e4d95d15.jpeg",
     "author_name": "Robert Henri",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/34528055/67012247"
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-art-spirit"
   },
   {
-    "book_id": "34432996",
-    "title": "Six Not-So-Easy Pieces: Einstein's Relativity, Symmetry, and Space-Time (Helix Books)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1488322923l/34432996._SY475_.jpg",
-    "author_name": "Richard P. Feynman",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/34432996/67012247"
-  },
-  {
-    "book_id": "30290691",
+    "book_id": "431759",
     "title": "The Effective Executive: The Definitive Guide to Getting the Right Things Done",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1464205224l/30290691._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/18094331/1776b16a2fcb3d8b793b9ca345c315454273e988.jpeg",
     "author_name": "Peter F. Drucker",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/30290691/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-effective-executive"
   },
   {
-    "book_id": "19258920",
+    "book_id": "66795",
     "title": "Outliers: The Story of Success",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386417882l/19258920.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/44146827/fd1756fafb0379e3e6d5e16cbd368c3fd400799b.jpeg",
     "author_name": "Malcolm Gladwell",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/19258920/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/outliers"
   },
   {
-    "book_id": "19173711",
+    "book_id": "431970",
     "title": "Delivering Happiness: A Path to Profits, Passion, and Purpose",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386154905l/19173711.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/28428767/074e41ac60a3d6d686c3093e372e876f28ded32f.jpeg",
     "author_name": "Tony Hsieh",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/19173711/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/delivering-happiness"
   },
   {
-    "book_id": "33824934",
-    "title": "Letters from a Self-Made Merchant to His Son",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1483974325l/33824934._SY475_.jpg",
-    "author_name": "George Horace Lorimer",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/33824934/67012247"
+    "book_id": "434409",
+    "title": "Letters from a Self-Made Merchant to His Son Being the Letters Written by John Graham: Head of the House of Graham & Company, Pork-Packers in Chicago",
+    "book_large_image_url": "https://assets.hardcover.app/edition/8860832/1450202-L.jpg",
+    "author_name": "George Horace Lorimer, Alan Taylor",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/letters-from-a-self-made-merchant-to-his-son-being-the-letters-written-by-john-graham"
   },
   {
-    "book_id": "22327437",
+    "book_id": "1172898",
     "title": "The Alliance: Managing Talent in the Networked Age",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1401111544l/22327437.jpg",
-    "author_name": "Reid Hoffman",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/22327437/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/external_data/60333434/83348857db5fbf0b6b0ef27452653ee2b8fa9bf5.jpeg",
+    "author_name": "Reid Hoffman, Ben Casnocha, Chris Yeh",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-alliance-managing-talent-in-the-networked-age"
   },
   {
-    "book_id": "31686023",
+    "book_id": "109507",
     "title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1472243005l/31686023._SY475_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/61087389/44371930487e1d6f843a3f2e887d534def71663c.jpeg",
     "author_name": "Ashlee Vance",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/31686023/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/elon-musk"
   },
   {
-    "book_id": "22047640",
+    "book_id": "386192",
     "title": "Zero to One: Notes on Startups, or How to Build the Future",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1409109903l/22047640.jpg",
-    "author_name": "Peter Thiel",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/22047640/67012247"
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7332745/5ba08e61c8dcdf704668cd0da4dc4af860d904dd.jpeg",
+    "author_name": "Peter Thiel, Blake  Masters",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/zero-to-one"
   },
   {
-    "book_id": "8165487",
-    "title": "The Millionaire Next Door: The Surprising Secrets of America's Wealthy",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1622944071l/8165487._SY475_.jpg",
-    "author_name": "Thomas J. Stanley",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/8165487/67012247"
-  },
-  {
-    "book_id": "1052",
+    "book_id": "356383",
     "title": "The Richest Man in Babylon",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348336780l/1052.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4162695/10873e97cdfa1d66eebc11193f25dab0711c2aa7.jpeg",
     "author_name": "George S. Clason",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/1052/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-richest-man-in-babylon"
   },
   {
-    "book_id": "106835",
-    "title": "The Intelligent Investor",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1409602421l/106835.jpg",
-    "author_name": "Benjamin Graham",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/106835/67012247"
+    "book_id": "427495",
+    "title": "The Millionaire Next Door: The Surprising Secrets of America's Wealthy",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/43301634/9bbe2464716507739b4f6f72c15c12b60357e839.jpeg",
+    "author_name": "Thomas J. Stanley, William D. Danko",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-millionaire-next-door"
   },
   {
-    "book_id": "115491",
-    "title": "Guerrilla Marketing: Easy and Inexpensive Strategies for Making Big Profits from Your Small Business",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348425446l/115491.jpg",
-    "author_name": "Jay Conrad Levinson",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/115491/67012247"
-  },
-  {
-    "book_id": "757122",
-    "title": "Tissot: The Story of a Watch Company",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1352433592l/757122.jpg",
-    "author_name": "Estelle Fallet",
-    "user_rating": "3",
-    "notes_url": "https://www.goodreads.com/notes/757122/67012247"
-  },
-  {
-    "book_id": "4692",
-    "title": "The Physician (Cole Family Trilogy, #1)",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1389582565l/4692.jpg",
-    "author_name": "Noah Gordon",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/4692/67012247"
-  },
-  {
-    "book_id": "4865",
-    "title": "How to Win Friends & Influence People",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1442726934l/4865._SY475_.jpg",
-    "author_name": "Dale Carnegie",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/4865/67012247"
-  },
-  {
-    "book_id": "60070512",
-    "title": "The Element: How Finding Your Passion Changes Everything",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1641741224l/60070512._SY475_.jpg",
-    "author_name": "Ken Robinson",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/60070512/67012247"
-  },
-  {
-    "book_id": "12676712",
-    "title": "Creating Innovators: The Making of Young People Who Will Change the World",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1403389170l/12676712.jpg",
-    "author_name": "Tony  Wagner",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/12676712/67012247"
-  },
-  {
-    "book_id": "21943956",
-    "title": "Rinoceronte",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1397757856l/21943956.jpg",
-    "author_name": "Henry Lankast",
-    "user_rating": "4",
-    "notes_url": "https://www.goodreads.com/notes/21943956/67012247"
-  },
-  {
-    "book_id": "214151722",
+    "book_id": "1799003",
     "title": "Spirited Away Film Comic: All-in-One Edition",
-    "book_large_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1730744526l/214151722._SX318_.jpg",
+    "book_large_image_url": "https://assets.hardcover.app/edition/31916598/baa0bb85cc4c743dc9074d8d826fa10a59c5a750.jpeg",
     "author_name": "Hayao Miyazaki",
-    "user_rating": "5",
-    "notes_url": "https://www.goodreads.com/notes/214151722/67012247"
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/spirited-away-film-comic"
+  },
+  {
+    "book_id": "1408975",
+    "title": "El m\u00e9dico",
+    "book_large_image_url": "https://assets.hardcover.app/edition/32545156/da93ef4882fd5f7b5015f66379d7e4df70514b72.jpeg",
+    "author_name": "Noah Gordon",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/el-medico-1986"
+  },
+  {
+    "book_id": "427812",
+    "title": "How to Win Friends and Influence People",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4427422/46f810c242de4d0b2ff73a92665d3d43a1b8f444.jpeg",
+    "author_name": "Dale Carnegie",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/how-to-win-friends-and-influence-people"
+  },
+  {
+    "book_id": "3184938",
+    "title": "Rinoceronte",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878063/ac026be879914ce81205a847f8e240c697c5db0e.jpeg",
+    "author_name": "Henry Lankast",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/rinoceronte"
+  },
+  {
+    "book_id": "431722",
+    "title": "The Intelligent Investor",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7333362/38cb672879a8ee3a8fc8244d813445d76c444a07.jpeg",
+    "author_name": "Benjamin Graham",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-intelligent-investor"
+  },
+  {
+    "book_id": "3184941",
+    "title": "The Element: How Finding Your Passion Changes Everything",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878066/0d06d70317d9599a868eff1835c246c6b52410fd.jpeg",
+    "author_name": "Ken Robinson, Lou Aronica",
+    "user_rating": "5.0",
+    "notes_url": "https://hardcover.app/books/the-element-how-finding-your-passion-changes-everything-how-finding-your-passion-changes-everything-2009"
+  },
+  {
+    "book_id": "536809",
+    "title": "Creating Innovators: The Making of Young People Who Will Change the World",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4231219/d1a5bc125671f2bcdc3d013830d1ab5eb510ddd9.jpeg",
+    "author_name": "Tony Wagner",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/creating-innovators"
+  },
+  {
+    "book_id": "431726",
+    "title": "Guerrilla Marketing",
+    "book_large_image_url": "https://assets.hardcover.app/edition/29705530/257530-L.jpg",
+    "author_name": "Jay Conrad Levinson, Jeannie Levinson, Amy Levinson",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/guerrilla-marketing"
+  },
+  {
+    "book_id": "3184947",
+    "title": "Tissot: The Story of a Watch Company",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4878075/425100590d08a825d1256bd56124ae8bdaf38745.jpeg",
+    "author_name": "Estelle Fallet",
+    "user_rating": "3.0",
+    "notes_url": "https://hardcover.app/books/tissot"
+  },
+  {
+    "book_id": "524080",
+    "title": "The Burnout Society",
+    "book_large_image_url": "https://assets.hardcover.app/book_mappings/7335525/4890ed67c9e99f07834d3a1060970fb3b113bae6.jpeg",
+    "author_name": "Byung-Chul Han, Erik Butler",
+    "user_rating": "4.0",
+    "notes_url": "https://hardcover.app/books/the-burnout-society"
   }
 ]
