@@ -1,49 +1,86 @@
 #!/usr/bin/env python3
 import json
-import sys
+import os
 import urllib.request
-import xml.etree.ElementTree as ET
+from urllib.parse import quote
 from pathlib import Path
 
 
-USER_ID = 67012247
+USERNAME = 'camilonova'
 PAGE_SIZE = 100
 TIMEOUT = 30
 OUTPUT_PATH = Path(__file__).with_name('books.json')
 
 
-def fetch_page(page):
-    url = (
-        f'https://www.goodreads.com/review/list_rss/{USER_ID}'
-        f'?shelf=read&sort=date_read&page={page}'
-    )
-    with urllib.request.urlopen(url, timeout=TIMEOUT) as response:
-        root = ET.fromstring(response.read())
+QUERY = """
+query ReadShelf($username: String!, $limit: Int!, $offset: Int!) {
+  users(where: {username: {_eq: $username}}) {
+    user_books(where: {status_id: {_eq: 3}, privacy_setting_id: {_eq: 1}},
+               order_by: [{last_read_date: desc_nulls_last}, {id: asc}],
+               limit: $limit, offset: $offset) {
+      rating
+      book {
+        id title slug
+        image { url }
+        contributions(order_by: {id: asc}) { author { name } }
+      }
+    }
+  }
+}
+"""
 
-    return [
-        {
-            'book_id': book_id,
-            'title': item.findtext('title') or '',
-            'book_large_image_url': item.findtext('book_large_image_url') or '',
-            'author_name': item.findtext('author_name') or '',
-            'user_rating': item.findtext('user_rating') or '',
-            'notes_url': f'https://www.goodreads.com/notes/{book_id}/{USER_ID}',
-        }
-        for item in root.findall('.//item')
-        if (book_id := item.findtext('book_id'))
-    ]
+
+def fetch_page(offset, token):
+    variables = {'username': USERNAME, 'limit': PAGE_SIZE, 'offset': offset}
+    request = urllib.request.Request(
+        'https://api.hardcover.app/v1/graphql',
+        data=json.dumps({'query': QUERY, 'variables': variables}).encode(),
+        headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'},
+    )
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        result = json.load(response)
+    if result.get('errors'):
+        raise ValueError(f"Hardcover query failed: {result['errors'][0]['message']}")
+    users = result['data']['users']
+    if len(users) != 1:
+        raise ValueError(f'Could not find Hardcover profile @{USERNAME}')
+    rows = users[0]['user_books']
+    if not isinstance(rows, list):
+        raise ValueError('Invalid Hardcover shelf')
+    books = []
+    for row in rows:
+        book = row['book']
+        if not all(book.get(key) for key in ('id', 'title', 'slug')):
+            raise ValueError('Incomplete Hardcover book')
+        books.append({
+            'book_id': str(book['id']),
+            'title': book['title'],
+            'book_large_image_url': (book['image'] or {}).get('url') or '',
+            'author_name': ', '.join(c['author']['name'] for c in book['contributions']
+                                     if c.get('author') and c['author'].get('name')),
+            'user_rating': str(row['rating'] or 0),
+            'notes_url': 'https://hardcover.app/books/' + quote(book['slug'], safe=''),
+        })
+    return books
 
 
 def fetch_books():
+    token = os.environ.get('HARDCOVER_API_TOKEN', '').strip().removeprefix('Bearer ').strip()
+    if not token:
+        raise ValueError('Set HARDCOVER_API_TOKEN to your Hardcover personal access token')
     books = []
-    for page in range(1, sys.maxsize):
-        page_books = fetch_page(page)
-        books.extend(page_books)
-        if len(page_books) < PAGE_SIZE:
+    seen_ids = set()
+    while True:
+        page_books = fetch_page(len(books), token)
+        if not page_books:
+            if not books:
+                raise ValueError('Hardcover returned no books; refusing to erase books.json')
             return books
-
-    raise RuntimeError('Goodreads pagination did not end')
-
+        page_ids = {book['book_id'] for book in page_books}
+        if seen_ids.intersection(page_ids) or len(page_ids) != len(page_books):
+            raise ValueError('Hardcover returned duplicate books; pagination may have failed')
+        seen_ids.update(page_ids)
+        books.extend(page_books)
 
 def write_books(books):
     temporary_path = OUTPUT_PATH.with_suffix('.json.tmp')
@@ -58,7 +95,7 @@ def main():
     try:
         books = fetch_books()
         write_books(books)
-    except (OSError, ET.ParseError) as error:
+    except (OSError, ValueError, KeyError, TypeError) as error:
         raise SystemExit(f'Could not update books: {error}') from error
 
     print(f'Updated {OUTPUT_PATH.name} with {len(books)} books.')

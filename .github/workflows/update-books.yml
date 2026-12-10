@@ -26,6 +26,8 @@ jobs:
           python-version: '3.13'
 
       - name: Update books
+        env:
+          HARDCOVER_API_TOKEN: ${{ secrets.HARDCOVER_API_TOKEN }}
         run: ./update_books
 
       - name: Commit changes

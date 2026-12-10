@@ -14,8 +14,10 @@ Then open your browser and go to [http://localhost:8000](http://localhost:8000).
 
 ## Books
 
-Books information is taken from [goodreads](https://www.goodreads.com/user/show/67012247-camilo-nova).
+The site syncs public finished books from [Camilo’s Hardcover read shelf](https://hardcover.app/@camilonova/books/read), newest read first.
 
-1. Run this script in the python shell ``./update_books.py``. This will update the list of books read from the goodreads profile.
-2. The script will create a `books.json` file.
-3. That's it. List of books will be updated according to how it is on the [goodreads profile](https://www.goodreads.com/review/list/67012247?shelf=read).
+Create a read-only personal access token in [Hardcover API settings](https://hardcover.app/account/api) with access to public profiles, public libraries, and book catalog data. Save it as the repository Actions secret `HARDCOVER_API_TOKEN`. The **Update books** workflow runs daily at 12:00 UTC and supports manual runs.
+
+To sync locally, set the same environment variable and run `./update_books`. A successful sync replaces `books.json` with the Hardcover shelf. An error, duplicate book, or empty shelf preserves the existing file.
+
+Run the tests with `python3 -B -m unittest discover -s tests`.
