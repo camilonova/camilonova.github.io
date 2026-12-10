@@ -28,13 +28,13 @@ class UpdateBooksTests(unittest.TestCase):
             'id': 42, 'slug': 'title', 'title': 'Title', 'image': None,
             'contributions': [{'author': {'name': 'Author'}}],
         }}
-        body = json.dumps({'data': {'users': [{'user_books': [row]}]}}).encode()
+        body = json.dumps({'data': {'me': [{'username': 'camilonova', 'user_books': [row]}]}}).encode()
         with patch.object(script.urllib.request, 'urlopen', return_value=io.BytesIO(body)) as fetch:
             books = script.fetch_page(7, 'test-token')
         request = fetch.call_args.args[0]
         self.assertEqual(request.get_header('Authorization'), 'Bearer test-token')
         self.assertEqual(json.loads(request.data)['variables'], {
-            'limit': 100, 'offset': 7, 'username': 'camilonova',
+            'limit': 100, 'offset': 7,
         })
         self.assertEqual(books, [{
             'book_id': '42', 'title': 'Title', 'author_name': 'Author',
@@ -59,9 +59,9 @@ class UpdateBooksTests(unittest.TestCase):
             urllib.error.HTTPError('https://api.hardcover.app', 404, 'Not Found', {}, None),
             b'<html><body>Sign in</body></html>',
             b'{"errors":[{"message":"permission denied"}],"data":null}',
-            b'{"data":{"users":[]}}',
-            b'{"data":{"users":[{"user_books":[]}]}}',
-            b'{"data":{"users":[{"user_books":[{"book":{}}]}]}}',
+            b'{"data":{"me":[]}}',
+            b'{"data":{"me":[{"username":"camilonova","user_books":[]}]}}',
+            b'{"data":{"me":[{"username":"camilonova","user_books":[{"book":{}}]}]}}',
         ]
         self.addCleanup(failures[0].close)
         with tempfile.TemporaryDirectory() as directory:

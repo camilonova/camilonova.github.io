@@ -14,8 +14,9 @@ OUTPUT_PATH = Path(__file__).with_name('books.json')
 
 
 QUERY = """
-query ReadShelf($username: String!, $limit: Int!, $offset: Int!) {
-  users(where: {username: {_eq: $username}}) {
+query ReadShelf($limit: Int!, $offset: Int!) {
+  me {
+    username
     user_books(where: {status_id: {_eq: 3}, privacy_setting_id: {_eq: 1}},
                order_by: [{last_read_date: desc_nulls_last}, {id: asc}],
                limit: $limit, offset: $offset) {
@@ -32,7 +33,7 @@ query ReadShelf($username: String!, $limit: Int!, $offset: Int!) {
 
 
 def fetch_page(offset, token):
-    variables = {'username': USERNAME, 'limit': PAGE_SIZE, 'offset': offset}
+    variables = {'limit': PAGE_SIZE, 'offset': offset}
     request = urllib.request.Request(
         'https://api.hardcover.app/v1/graphql',
         data=json.dumps({'query': QUERY, 'variables': variables}).encode(),
@@ -53,8 +54,8 @@ def fetch_page(offset, token):
             raise ValueError(f'Hardcover returned HTTP {error.code}: {str(detail).replace(token, "[redacted]")[:600]}') from error
     if result.get('errors'):
         raise ValueError(f"Hardcover query failed: {result['errors'][0]['message']}")
-    users = result['data']['users']
-    if len(users) != 1:
+    users = result['data']['me']
+    if len(users) != 1 or users[0]['username'] != USERNAME:
         raise ValueError(f'Could not find Hardcover profile @{USERNAME}')
     rows = users[0]['user_books']
     if not isinstance(rows, list):
