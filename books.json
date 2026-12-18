@@ -456,12 +456,12 @@
     "notes_url": "https://hardcover.app/books/when-breath-becomes-air"
   },
   {
-    "book_id": "2605750",
-    "title": "Excellent Advice for Living: Wisdom I Wish I'd Known Earlier",
-    "book_large_image_url": "",
+    "book_id": "728479",
+    "title": "Excellent Advice for Living",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/4888426/0f7cb53aa03d25495790c0b08b1afdf0b3dc3af7.jpeg",
     "author_name": "Kevin Kelly",
     "user_rating": "5.0",
-    "notes_url": "https://hardcover.app/books/excellent-advice-for-living-wisdom-i-wish-id-known-earlier-wisdom-i-wish-id-known-earlier"
+    "notes_url": "https://hardcover.app/books/excellent-advice-for-living"
   },
   {
     "book_id": "149361",
@@ -1265,8 +1265,8 @@
   },
   {
     "book_id": "445661",
-    "title": "The Manual",
-    "book_large_image_url": "https://assets.hardcover.app/edition/5159473/10093423-L.jpg",
+    "title": "The Manual: A Philosopher's Guide to Life",
+    "book_large_image_url": "https://assets.hardcover.app/external_data/59402460/0c611b88688a3935f3768b1396093e95a24b2ed0.jpeg",
     "author_name": "Epictetus, Ancient Renewal, Sam Torode",
     "user_rating": "5.0",
     "notes_url": "https://hardcover.app/books/the-manual"
